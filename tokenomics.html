@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$GRAF Tokenomics — Full Allocation & Vesting Breakdown | OMNIGRAF</title>
+  <meta name="description" content="Complete OMNIGRAF tokenomics: 1B fixed supply, 10 allocation buckets, vesting schedules, FDV targets, Monte Carlo stress tests. 84% locked at TGE. Full transparency.">
+  <link rel="canonical" href="https://www.omnigrafx.com/tokenomics">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.omnigrafx.com/tokenomics">
+  <meta property="og:title" content="$GRAF Tokenomics — Full Breakdown">
+  <meta property="og:description" content="1B fixed supply, 84% locked at TGE, 10 allocation buckets with full vesting schedules. Zero pool deaths across 50K Monte Carlo simulations.">
+  <meta property="og:image" content="https://www.omnigrafx.com/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=1777069249">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.omnigrafx.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Tokenomics", "item": "https://www.omnigrafx.com/tokenomics" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <canvas id="graphene-canvas"></canvas>
+
+  <nav class="nav" role="navigation">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo"><img src="/images/logo.png" alt="OMNIGRAF" class="nav-logo-img"><span class="logo-text">OMNIGRAF</span></a>
+      <ul class="nav-links">
+        <li><a href="/">Overview</a></li>
+        <li><a href="/presale">Presale</a></li>
+        <li><a href="/science">Science</a></li>
+        <li><a href="/how-it-works">How It Works</a></li>
+        <li><a href="/tokenomics" class="active">Tokenomics</a></li>
+        <li><a href="/faq">FAQ</a></li>
+        <li><a href="/#whitelist" class="wallet-connect-btn"><span class="dot"></span> Get Whitelisted</a></li>
+      </ul>
+      <button class="nav-hamburger" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <section class="page-hero" style="padding-bottom:40px;">
+    <div class="hero-bg">
+      <img src="/images/tokenomics-bg.jpg" alt="Token allocation data visualization" loading="eager" width="1920" height="1080">
+    </div>
+    <div class="container page-hero-content">
+      <h1>Full Tokenomics Breakdown</h1>
+      <p>Every number verified. Every allocation documented. Every lock on-chain.</p>
+    </div>
+  </section>
+
+  <!-- KEY METRICS -->
+  <section class="section" style="padding-top:40px;">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Key Metrics</div>
+        <h2 class="section-title">The Numbers</h2>
+        <div class="token-meta">
+          OMNIGRAF <span>·</span> $GRAF <span>·</span> Base (Aerodrome) <span>·</span> 1,000,000,000 fixed supply <span>·</span> no mint function
+        </div>
+      </div>
+
+      <div class="stats-grid fade-up">
+        <div class="stat-card">
+          <div class="stat-label">Launch FDV</div>
+          <div class="stat-value cyan">$4.5M</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Presale Discount</div>
+          <div class="stat-value green">65.8%</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Circulating Float</div>
+          <div class="stat-value gold">16%</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Hard Cap Raise</div>
+          <div class="stat-value cyan">$360K</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Peak FDV (Hard Cap)</div>
+          <div class="stat-value green">$9.7M</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Pool Deaths (Monte Carlo)</div>
+          <div class="stat-value gold">0 / 50K</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORE PARAMETERS -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Parameters</div>
+        <h2 class="section-title">Core Token Parameters</h2>
+      </div>
+
+      <div class="params-grid fade-up">
+        <div class="params-card">
+          <h3>Token</h3>
+          <div class="param-row"><span class="param-key">Name</span><span class="param-val">OMNIGRAF</span></div>
+          <div class="param-row"><span class="param-key">Ticker</span><span class="param-val">$GRAF</span></div>
+          <div class="param-row"><span class="param-key">Chain</span><span class="param-val">Base (EVM L2)</span></div>
+          <div class="param-row"><span class="param-key">DEX</span><span class="param-val">Aerodrome Finance</span></div>
+          <div class="param-row"><span class="param-key">Total Supply</span><span class="param-val">1,000,000,000</span></div>
+          <div class="param-row"><span class="param-key">Mint Function</span><span class="param-val" style="color:var(--accent-green);">None — Fixed</span></div>
+        </div>
+        <div class="params-card">
+          <h3>Pricing</h3>
+          <div class="param-row"><span class="param-key">Launch FDV</span><span class="param-val">$4,500,000</span></div>
+          <div class="param-row"><span class="param-key">TGE Price</span><span class="param-val">$0.004500</span></div>
+          <div class="param-row"><span class="param-key">Presale Price</span><span class="param-val" style="color:var(--accent-green);">$0.001539</span></div>
+          <div class="param-row"><span class="param-key">Discount</span><span class="param-val">65.8% below TGE</span></div>
+          <div class="param-row"><span class="param-key">Soft Cap</span><span class="param-val">$120,000 (full refund if missed)</span></div>
+          <div class="param-row"><span class="param-key">Hard Cap</span><span class="param-val">$360,000</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FULL ALLOCATION TABLE -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Allocation</div>
+        <h2 class="section-title">Token Allocation</h2>
+        <p class="section-desc">1,000,000,000 total supply — verified. No rounding errors.</p>
+      </div>
+
+      <div class="fade-up" style="overflow-x: auto;">
+        <table class="allocation-table">
+          <thead>
+            <tr><th>Bucket</th><th>Tokens</th><th>%</th><th>Unlock Schedule</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Public Presale</td><td>234,000,000</td><td>23.4%</td><td>50% at TGE · 50% stream daily over 15 months</td></tr>
+            <tr><td>Referral Bonus Pool</td><td>23,400,000</td><td>2.3%</td><td>100% at TGE to referrers</td></tr>
+            <tr><td>Treasury / Graphene Council</td><td>392,600,000</td><td>39.3%</td><td>Gnosis Safe 3-of-5 · cash-first draw rule</td></tr>
+            <tr><td>Ecosystem / Staking</td><td>150,000,000</td><td>15.0%</td><td>Fixed pool · daily drip 36 months</td></tr>
+            <tr><td>Burn Reserve</td><td>50,000,000</td><td>5.0%</td><td>$3M / $5M / $10M FDV milestone triggers</td></tr>
+            <tr><td>Team & Founders</td><td>50,000,000</td><td>5.0%</td><td>30-day cliff · 36-month Sablier stream</td></tr>
+            <tr><td>Community Airdrop</td><td>40,000,000</td><td>4.0%</td><td>50% TGE · 50% stream 15 months</td></tr>
+            <tr><td>Marketing</td><td>30,000,000</td><td>3.0%</td><td>12-month Sablier stream</td></tr>
+            <tr><td>LP Pool (locked)</td><td>30,000,000</td><td>3.0%</td><td>Locked in Aerodrome pool 24 months</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><td>TOTAL</td><td>1,000,000,000</td><td>100%</td><td>Verified — no rounding errors</td></tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <div class="float-note fade-up">
+        <strong>Circulating at TGE: 160,400,000 (16.0%)</strong> — 84% locked. The team holds 5% on a 36-month Sablier stream with a 30-day cliff. Maximum team unlock: 1,388,889 tokens/month. No bulk unlock. No day-one dump.
+      </div>
+    </div>
+  </section>
+
+  <!-- VESTING DETAIL -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Vesting</div>
+        <h2 class="section-title">Vesting Design: Claim-on-Demand</h2>
+        <p class="section-desc">Your tokens accumulate automatically. Claim when you want. No daily transactions required. No gas wasted.</p>
+      </div>
+
+      <div class="vesting-grid fade-up">
+        <div class="vesting-card">
+          <h4>At TGE</h4>
+          <div class="vesting-pct" style="color:var(--accent-cyan);">50%</div>
+          <div class="vesting-detail">Unlocked immediately to your wallet</div>
+        </div>
+        <div class="vesting-card">
+          <h4>Streaming</h4>
+          <div class="vesting-pct" style="color:var(--accent-green);">50%</div>
+          <div class="vesting-detail">Daily linear release via Sablier</div>
+        </div>
+        <div class="vesting-card">
+          <h4>Full Unlock</h4>
+          <div class="vesting-pct" style="color:var(--accent-gold);">15mo</div>
+          <div class="vesting-detail">100% available by month 15</div>
+        </div>
+      </div>
+
+      <div class="challenge-grid fade-up" style="margin-top: 48px;">
+        <div class="challenge-card">
+          <div class="challenge-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+          <h4>No Daily Claims</h4>
+          <p>Tokens accumulate. Claim on your schedule, not a forced one.</p>
+        </div>
+        <div class="challenge-card">
+          <div class="challenge-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg></div>
+          <h4>Gas Efficient</h4>
+          <p>Save on transaction fees by claiming less frequently.</p>
+        </div>
+        <div class="challenge-card">
+          <div class="challenge-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg></div>
+          <h4>Simple</h4>
+          <p>No complex schedules. No missed windows. Your tokens, your timing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRESS TEST -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Stress Test</div>
+        <h2 class="section-title">Monte Carlo Simulation Results</h2>
+        <p class="section-desc">50,000 randomized market scenarios. Zero pool deaths. The tokenomics hold under pressure.</p>
+      </div>
+
+      <div class="stats-grid fade-up" style="max-width: 600px; margin: 0 auto;">
+        <div class="stat-card">
+          <div class="stat-label">Simulations</div>
+          <div class="stat-value cyan">50,000</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Pool Deaths</div>
+          <div class="stat-value green">0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Survival Rate</div>
+          <div class="stat-value gold">100%</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content fade-up">
+        <h2>The Numbers Check Out. Now Verify Them Yourself.</h2>
+        <p>Every allocation, lock, and stream is verifiable on BaseScan after TGE.</p>
+        <div class="hero-actions">
+          <a href="/presale" class="btn btn-primary hex-burst" data-burst="true">Join the Presale →</a>
+          <a href="/faq" class="btn btn-secondary">FAQ & Due Diligence →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-copy">&copy; 2026 OMNIGRAF. The payment token for the graphene economy.</div>
+        <div class="footer-links"><a href="/legal">Legal &amp; Risk Disclosure</a></div>
+        <div class="social-links">
+          <a href="https://x.com/OmnigrafOGX" target="_blank" rel="noopener" class="social-link" title="Twitter/X"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="#" class="social-link" title="Discord (coming soon)"><svg viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.12-.098.246-.198.373-.292a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg></a>
+          <a href="#" class="social-link" title="Telegram (coming soon)"><svg viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+        </div>
+        <div class="footer-badge">Powered by <strong>Base</strong></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/graphene.js"></script>
+</body>
+</html>

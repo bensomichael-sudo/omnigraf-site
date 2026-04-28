@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How $GRAF Works — Token Mechanics & Safety Design | OMNIGRAF</title>
+  <meta name="description" content="Understand the OMNIGRAF token mechanics: fee distribution, liquidity strengthening, burn mechanism, staking rewards, and built-in safety features. Fixed supply on Base.">
+  <link rel="canonical" href="https://www.omnigrafx.com/how-it-works">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.omnigrafx.com/how-it-works">
+  <meta property="og:title" content="How $GRAF Works — Token Mechanics & Safety">
+  <meta property="og:description" content="Fee distribution, burn mechanism, staking rewards, and safety features. Built on Base.">
+  <meta property="og:image" content="https://www.omnigrafx.com/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=1777069249">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.omnigrafx.com/" },
+      { "@type": "ListItem", "position": 2, "name": "How It Works", "item": "https://www.omnigrafx.com/how-it-works" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <canvas id="graphene-canvas"></canvas>
+
+  <nav class="nav" role="navigation">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo"><img src="/images/logo.png" alt="OMNIGRAF" class="nav-logo-img"><span class="logo-text">OMNIGRAF</span></a>
+      <ul class="nav-links">
+        <li><a href="/">Overview</a></li>
+        <li><a href="/presale">Presale</a></li>
+        <li><a href="/science">Science</a></li>
+        <li><a href="/how-it-works" class="active">How It Works</a></li>
+        <li><a href="/tokenomics">Tokenomics</a></li>
+        <li><a href="/faq">FAQ</a></li>
+        <li><a href="/#whitelist" class="wallet-connect-btn"><span class="dot"></span> Get Whitelisted</a></li>
+      </ul>
+      <button class="nav-hamburger" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="hero-bg">
+      <img src="/images/trust-security.jpg" alt="Blockchain security and smart contract design" loading="eager" width="1920" height="1080">
+    </div>
+    <div class="container page-hero-content">
+      <h1>How the $GRAF Token Works</h1>
+      <p>Token mechanics, fee distribution, safety features, and the ecosystem alignment model. All verifiable on-chain.</p>
+    </div>
+  </section>
+
+  <!-- TOKEN OVERVIEW -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Overview</div>
+        <h2 class="section-title">Token Parameters</h2>
+      </div>
+
+      <div class="params-grid fade-up">
+        <div class="params-card">
+          <h3>Token</h3>
+          <div class="param-row"><span class="param-key">Name</span><span class="param-val">OMNIGRAF</span></div>
+          <div class="param-row"><span class="param-key">Ticker</span><span class="param-val">$GRAF</span></div>
+          <div class="param-row"><span class="param-key">Chain</span><span class="param-val">Base (EVM L2)</span></div>
+          <div class="param-row"><span class="param-key">DEX</span><span class="param-val">Aerodrome Finance</span></div>
+          <div class="param-row"><span class="param-key">Total Supply</span><span class="param-val">1,000,000,000</span></div>
+          <div class="param-row"><span class="param-key">Mint Function</span><span class="param-val" style="color:var(--accent-green);">None — Fixed</span></div>
+        </div>
+        <div class="params-card">
+          <h3>Pricing</h3>
+          <div class="param-row"><span class="param-key">Launch FDV</span><span class="param-val">$4,500,000</span></div>
+          <div class="param-row"><span class="param-key">TGE Price</span><span class="param-val">$0.004500</span></div>
+          <div class="param-row"><span class="param-key">Presale Price</span><span class="param-val" style="color:var(--accent-green);">$0.001539</span></div>
+          <div class="param-row"><span class="param-key">Discount</span><span class="param-val">65.8% below TGE</span></div>
+          <div class="param-row"><span class="param-key">Soft Cap</span><span class="param-val">$120,000</span></div>
+          <div class="param-row"><span class="param-key">Hard Cap</span><span class="param-val">$360,000</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOKEN ENGINE -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Fee Distribution</div>
+        <h2 class="section-title">What the Token Engine Does</h2>
+        <p class="section-desc">Transaction fees are distributed automatically to four ecosystem functions. No manual intervention. No central authority.</p>
+      </div>
+
+      <div class="engine-grid fade-up">
+        <div class="engine-card">
+          <div class="engine-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></div>
+          <h4>Liquidity Strengthening</h4>
+          <p>Protocol-owned liquidity (POL) design keeps trading conditions healthy over time.</p>
+          <ul class="engine-list">
+            <li>Automatic LP provision from fees</li>
+            <li>Reduced reliance on individual LPs</li>
+            <li>Long-term liquidity stability</li>
+          </ul>
+        </div>
+        <div class="engine-card">
+          <div class="engine-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line><line x1="8" y1="4" x2="8" y2="20"></line></svg></div>
+          <h4>Treasury Support</h4>
+          <p>Ecosystem development treasury funds research, partnerships, and infrastructure.</p>
+          <ul class="engine-list">
+            <li>Graphene R&D coordination funding</li>
+            <li>Ecosystem partnerships</li>
+            <li>Education and awareness initiatives</li>
+          </ul>
+        </div>
+        <div class="engine-card">
+          <div class="engine-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1.5-2.5S8 8.38 8 7a2.5 2.5 0 0 1 5 0"></path><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg></div>
+          <h4>Burn Mechanism</h4>
+          <p>Deflationary burns reduce supply over time. Capped at 30% to prevent instability.</p>
+          <ul class="engine-list">
+            <li>Deflationary pressure on total supply</li>
+            <li>Max burn: 30% of total supply</li>
+            <li>Burn rate decreases over time</li>
+          </ul>
+        </div>
+        <div class="engine-card">
+          <div class="engine-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12V8H6a2 2 0 0 1-2-2c0-1.1.9-2 2-2h12v4"></path><path d="M4 6v12c0 1.1.9 2 2 2h14v-4"></path><path d="M18 12a2 2 0 0 0-2 2c0 1.1.9 2 2 2h4v-4h-4z"></path></svg></div>
+          <h4>Rewards Pool</h4>
+          <p>Staking and participation incentives for long-term holders.</p>
+          <ul class="engine-list">
+            <li>Staking rewards from fee pool</li>
+            <li>Community lottery pool</li>
+            <li>Participation-based incentives</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ECOSYSTEM ALIGNMENT -->
+  <section class="section">
+    <div class="container">
+      <div class="content-grid fade-up">
+        <div>
+          <div class="section-label">Alignment</div>
+          <h2 class="section-title" style="text-align:left;">Ecosystem Alignment & Liquidity</h2>
+          <p style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 16px;">
+            Graphene producers, research groups, and stakeholders who hold tokens have aligned incentives for ecosystem health. Their success is tied to token stability and ecosystem growth.
+          </p>
+          <p style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 16px;">
+            Ecosystem participants may choose to contribute liquidity over time. These contributions are discretionary and documented on-chain — not guaranteed.
+          </p>
+
+        </div>
+        <div class="content-img">
+          <img src="/images/trust-security.jpg" alt="Blockchain trust and security infrastructure" loading="lazy" width="800" height="600">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAFETY FEATURES -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Security</div>
+        <h2 class="section-title">Safety-First Design</h2>
+        <p class="section-desc">Every safeguard is enforced by the smart contract. Not by promises. Not by trust. By code.</p>
+      </div>
+
+      <div class="safety-grid fade-up">
+        <div class="safety-item"><span class="safety-check">✓</span> Fixed max supply — no infinite minting possible</div>
+        <div class="safety-item"><span class="safety-check">✓</span> Hard caps on buy tax (≤3%) and sell tax (≤7%)</div>
+        <div class="safety-item"><span class="safety-check">✓</span> LP timelock mechanism — liquidity can't be pulled</div>
+        <div class="safety-item"><span class="safety-check">✓</span> Time-delayed governance for sensitive changes</div>
+        <div class="safety-item"><span class="safety-check">✓</span> Claim-on-demand vesting — no forced claims</div>
+        <div class="safety-item"><span class="safety-check">✓</span> Audited by SolidProof before TGE</div>
+      </div>
+
+      <div style="text-align: center; margin-top: 48px;" class="fade-up">
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px;">Even strong safeguards cannot eliminate market risk, contract risk, or regulatory risk.</p>
+        <div class="params-grid" style="max-width: 600px; margin: 0 auto;">
+          <div class="params-card" style="text-align: center;">
+            <h3>Token Contract</h3>
+            <p style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-muted); margin-top: 8px;">Published at TGE</p>
+          </div>
+          <div class="params-card" style="text-align: center;">
+            <h3>Sale Contract</h3>
+            <p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-secondary); margin-top: 8px; word-break: break-all;">
+              <a href="https://basescan.org/address/0x7A329d5A159f4025ddCfB1a78aE3809Fa824659c" target="_blank" rel="noopener">0x7A329...659c</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content fade-up">
+        <h2>Ready to Participate?</h2>
+        <p>Review the risks and contracts. Then decide.</p>
+        <div class="hero-actions">
+          <a href="/presale" class="btn btn-primary hex-burst" data-burst="true">Join the Presale →</a>
+          <a href="/faq" class="btn btn-secondary">FAQ & Due Diligence →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-copy">&copy; 2026 OMNIGRAF. The payment token for the graphene economy.</div>
+        <div class="footer-links"><a href="/legal">Legal &amp; Risk Disclosure</a></div>
+        <div class="social-links">
+          <a href="https://x.com/OmnigrafOGX" target="_blank" rel="noopener" class="social-link" title="Twitter/X"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="#" class="social-link" title="Discord (coming soon)"><svg viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.12-.098.246-.198.373-.292a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg></a>
+          <a href="#" class="social-link" title="Telegram (coming soon)"><svg viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+        </div>
+        <div class="footer-badge">Powered by <strong>Base</strong></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/graphene.js"></script>
+</body>
+</html>
